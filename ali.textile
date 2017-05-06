@@ -2,3 +2,18 @@
 * srds:设置白名单：外网用0.0.0.0/0	
 * 设置外网模式：ip：xxx.mysql.rds.aliyuncs.com
 * 链接测试：mysql –h xxx.mysql.rds.aliyuncs.com –P 3306 –u root –p
+
+
+本地安装XSHELL5 和 XFTP5
+ECS：JDK1.8 install
+1，download  jdk and tomcat
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+http://tomcat.apache.org/download-70.cgi
+通过XFTP5把tomcat上传到ECS上
+sudo mkdir /usr/local/tomcat7
+tar -zxv -f apache-tomcat-7.0.77.tar.gz
+mv apache-tomcat-7.0.77 tomcat7
+./usr/tomcat7/bin/startup.sh
+
+输入下面地址，访问可以打开
+http://ip:8080
